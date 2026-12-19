@@ -85,5 +85,4 @@ jobs:
           name: HyperDroid-Windowed-Explorer-APK
           path: HyperDroid-Windowed-Explorer.apk
           if-no-files-found: error
-          ret
-          ention-days: 14
+          retention-days: 14
